@@ -42,8 +42,8 @@ function fakeLayout() {
   };
 }
 
-const tab = (id: string, noteId?: string) =>
-  ({ id, paneId: "main", panelId: "scratchpad/scratch", params: { id: noteId } }) as never;
+const tab = (id: string, noteId?: string, pluginId = "scratchpad") =>
+  ({ id, paneId: "main", panelId: `${pluginId}/scratch`, params: { id: noteId } }) as never;
 
 function setup(drafts: Record<string, string> = {}) {
   const backend = {
@@ -73,6 +73,14 @@ test("closing a tab with content reopens it and asks", async () => {
   await settle();
   expect(s.layout.open).toHaveBeenCalledOnce();
   expect(s.notes.get("a")).toMatchObject({ text: "hello", closing: true });
+});
+
+test("asks when the plugin is installed under another ID", async () => {
+  const s = setup({ a: "1" });
+  s.add(tab("t1", "a", "my-notes"));
+  s.layout.close("t1");
+  await settle();
+  expect(s.notes.get("a").closing).toBe(true);
 });
 
 test("closing an empty tab does not ask", async () => {

@@ -2,7 +2,8 @@ import type { PluginLayoutTab, PluginWorkspaceLayout } from "@getpaseo/plugin/cl
 import type { Notes } from "./notes";
 
 export const PANEL_ID = "scratch";
-const QUALIFIED_PANEL_ID = `scratchpad/${PANEL_ID}`;
+/** Matched without the plugin ID, which `paseo plugin install --id` can change. */
+const PANEL_SUFFIX = `/${PANEL_ID}`;
 
 /** Tabs from the "+" menu carry no id, so their note is named after the tab. */
 export function noteKey(workspaceId: string, tabId: string, id: string | undefined): string {
@@ -23,7 +24,7 @@ export function createCloseGuard(layoutOf: LayoutSource, notes: Notes) {
   function scratchTabs(workspaceId: string): Map<string, PluginLayoutTab> {
     const tabs = layoutOf(workspaceId)
       .get()
-      .tabs.filter((tab) => tab.panelId === QUALIFIED_PANEL_ID);
+      .tabs.filter((tab) => tab.panelId.endsWith(PANEL_SUFFIX));
     return new Map(
       tabs.map((tab) => [noteKey(workspaceId, tab.id, tab.params.id as string | undefined), tab]),
     );
