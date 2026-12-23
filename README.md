@@ -4,7 +4,9 @@ English | [한국어](README.ko.md)
 
 A blank note that fills a whole [Paseo](https://paseo.sh) workspace tab. When you close the tab, choose **Save**, **Don't save** or **Cancel**.
 
-![The save dialog over a scratchpad](assets/screenshot-close.png)
+| Write in the whole tab | Decide when you close it |
+| --- | --- |
+| ![A scratchpad filling the tab](assets/screenshot-editor.png) | ![The save dialog over a scratchpad](assets/screenshot-close.png) |
 
 | Action | How |
 | --- | --- |
@@ -59,6 +61,7 @@ OVERVIEW.md           Registry listing page
 2. Apply the change with `paseo plugin reload scratchpad`. Read errors with `paseo plugin logs scratchpad`.
 3. For a release, raise `version` in `package.json` and update `CHANGELOG.md`.
 4. When using a newer Paseo API, raise `requirements.paseo` in `paseo-plugin.json` and the `@getpaseo/plugin` version together.
+5. Keep `README.md` and `README.ko.md` in step.
 
 ### Why a closed tab reopens
 
