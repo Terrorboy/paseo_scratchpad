@@ -1,0 +1,21 @@
+{
+  "title": "Bloco de rascunho",
+  "newScratchpad": "Novo bloco de rascunho",
+  "saveToProject": "Salvar o rascunho no projeto",
+  "placeholder": "Comece a digitar. Ao fechar a aba, você decide se quer salvar.",
+  "closeTitle": "Salvar este rascunho?",
+  "closeMessage": "Se você não salvar, o conteúdo será perdido.",
+  "saveMessage": "A nota é salva como um novo arquivo neste projeto.",
+  "path": "Caminho no projeto",
+  "save": "Salvar",
+  "discard": "Não salvar",
+  "cancel": "Cancelar",
+  "saved": "Salvo em {{path}}",
+  "exists": "Já existe um arquivo com esse nome. Escolha outro.",
+  "outside": "Escolha um caminho dentro deste projeto.",
+  "invalid": "Digite um nome de arquivo.",
+  "failed": "Não foi possível salvar: {{message}}",
+  "loadFailed": "Não foi possível carregar este rascunho.",
+  "draftFailed": "Este rascunho ainda não tem backup. Uma nova tentativa será feita na próxima edição.",
+  "retry": "Tentar novamente"
+}

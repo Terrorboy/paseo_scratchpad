@@ -1,0 +1,21 @@
+{
+  "title": "Scratchpad",
+  "newScratchpad": "New scratchpad",
+  "saveToProject": "Save scratchpad to project",
+  "placeholder": "Start typing. You choose whether to save when you close the tab.",
+  "closeTitle": "Save this scratchpad?",
+  "closeMessage": "If you don't save it, its contents are gone.",
+  "saveMessage": "The note is saved as a new file in this project.",
+  "path": "Path in the project",
+  "save": "Save",
+  "discard": "Don't save",
+  "cancel": "Cancel",
+  "saved": "Saved to {{path}}",
+  "exists": "A file with this name already exists. Choose another name.",
+  "outside": "Choose a path inside this project.",
+  "invalid": "Enter a file name.",
+  "failed": "Could not save: {{message}}",
+  "loadFailed": "Could not load this scratchpad.",
+  "draftFailed": "This draft is not backed up yet. It is retried on your next edit.",
+  "retry": "Try again"
+}

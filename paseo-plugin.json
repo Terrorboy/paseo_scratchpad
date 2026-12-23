@@ -1,0 +1,12 @@
+{
+  "id": "scratchpad",
+  "name": "Scratchpad",
+  "description": "Full-tab scratch notes. Choose whether to save them to the project when you close the tab.",
+  "media": [
+    "assets/screenshot-close.png",
+    "assets/screenshot-editor.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.22.3"
+  }
+}

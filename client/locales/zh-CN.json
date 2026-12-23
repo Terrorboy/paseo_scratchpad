@@ -1,0 +1,21 @@
+{
+  "title": "草稿板",
+  "newScratchpad": "新建草稿板",
+  "saveToProject": "将草稿板保存到项目",
+  "placeholder": "直接输入即可。关闭标签页时再决定是否保存。",
+  "closeTitle": "要保存此草稿板吗？",
+  "closeMessage": "如果不保存，内容将会丢失。",
+  "saveMessage": "将作为新文件保存到此项目。",
+  "path": "项目内路径",
+  "save": "保存",
+  "discard": "不保存",
+  "cancel": "取消",
+  "saved": "已保存到 {{path}}",
+  "exists": "已存在同名文件，请换一个名称。",
+  "outside": "请输入此项目内的路径。",
+  "invalid": "请输入文件名。",
+  "failed": "无法保存：{{message}}",
+  "loadFailed": "无法加载此草稿板。",
+  "draftFailed": "草稿尚未备份，将在下次编辑时重试。",
+  "retry": "重试"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Bloc de notas",
+  "newScratchpad": "Nuevo bloc de notas",
+  "saveToProject": "Guardar el bloc de notas en el proyecto",
+  "placeholder": "Empieza a escribir. Al cerrar la pestaña decides si lo guardas.",
+  "closeTitle": "¿Guardar este bloc de notas?",
+  "closeMessage": "Si no lo guardas, se perderá su contenido.",
+  "saveMessage": "La nota se guarda como un archivo nuevo en este proyecto.",
+  "path": "Ruta en el proyecto",
+  "save": "Guardar",
+  "discard": "No guardar",
+  "cancel": "Cancelar",
+  "saved": "Guardado en {{path}}",
+  "exists": "Ya existe un archivo con este nombre. Elige otro.",
+  "outside": "Elige una ruta dentro de este proyecto.",
+  "invalid": "Escribe un nombre de archivo.",
+  "failed": "No se pudo guardar: {{message}}",
+  "loadFailed": "No se pudo cargar este bloc de notas.",
+  "draftFailed": "Este borrador aún no tiene copia de seguridad. Se reintentará en la próxima edición.",
+  "retry": "Reintentar"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Bloc-notes",
+  "newScratchpad": "Nouveau bloc-notes",
+  "saveToProject": "Enregistrer le bloc-notes dans le projet",
+  "placeholder": "Commencez à écrire. Vous choisirez de l’enregistrer ou non en fermant l’onglet.",
+  "closeTitle": "Enregistrer ce bloc-notes ?",
+  "closeMessage": "Si vous ne l’enregistrez pas, son contenu sera perdu.",
+  "saveMessage": "La note est enregistrée dans un nouveau fichier de ce projet.",
+  "path": "Chemin dans le projet",
+  "save": "Enregistrer",
+  "discard": "Ne pas enregistrer",
+  "cancel": "Annuler",
+  "saved": "Enregistré dans {{path}}",
+  "exists": "Un fichier porte déjà ce nom. Choisissez-en un autre.",
+  "outside": "Choisissez un chemin à l’intérieur de ce projet.",
+  "invalid": "Saisissez un nom de fichier.",
+  "failed": "Échec de l’enregistrement : {{message}}",
+  "loadFailed": "Impossible de charger ce bloc-notes.",
+  "draftFailed": "Ce brouillon n’est pas encore sauvegardé. Nouvel essai à la prochaine modification.",
+  "retry": "Réessayer"
+}
